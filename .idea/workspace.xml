@@ -2,8 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="4623751a-873f-46ad-8859-eb373891f857" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/jsLibraryMappings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jsLibraryMappings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../portfolio/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../portfolio/index.html" afterDir="false" />
     </list>
@@ -168,7 +166,7 @@
       <workItem from="1782212770631" duration="158000" />
       <workItem from="1782212937705" duration="8298000" />
       <workItem from="1782472092209" duration="21916000" />
-      <workItem from="1782636572510" duration="4251000" />
+      <workItem from="1782636572510" duration="5233000" />
     </task>
     <servers />
   </component>
