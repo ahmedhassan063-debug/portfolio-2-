@@ -1,0 +1,29 @@
+html,body {
+    height: 100%; width: 100%; margin: 0; padding: 0;
+}
+.bgi {
+    background-image: url("photos/9af78a91-f926-442b-a990-acd03ff80606.jpg"); z-index: -100; background-size: cover; background-repeat: no-repeat;
+    background-position: center center; filter: grayscale(100%); position: absolute; height: 100%; width: 100%; top: 0; left: 0;
+}
+#wrapper {
+    z-index: 1;
+    position: absolute; top: 50%; left: 50%; background-color: rgba(255,255,255,0.8); width: 60%; height: 70%; border: 1px solid transparent; border-radius: 3px;
+    transform: translate(-50%,-50%);
+    box-shadow: 0 0 10px 0 white;
+    vertical-align: center;
+}
+#wi {
+    width: 100px; height: 100px; border-radius: 50px; filter: grayscale(100%) ; position: relative ;  top: 0; left: 50%; transform: translate(-50px,-50px);
+    box-shadow: 0 0 5px 0 black;
+}
+#uc,#pc {color: black;}
+#H1 {border-bottom: 3px solid #250655;  }
+#H1,#f1,#f2 {text-align: center}
+#H1 {position: absolute; top: 12%; left: 37%; }
+#f1 {position: absolute; top: 40%; left: 20%; }
+#but {background-color: darkgray; width: 60px; height: 30px; border-radius: 5px; text-align: center; color: white; border: darkgray 1px; }
+#f2 {position: absolute; top: 40%; right: 20%; }
+#rb {background-color: darkgray; width: 60px; height: 30px; border-radius: 5px; text-align: center; color: white; border: darkgray 1px; }
+#line {vertical-align: center; height: 250px; border-right: black 2px solid; position: absolute; right: -47%; top: -25%;}
+
+

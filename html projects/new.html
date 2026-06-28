@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        #img11 {
+            width: 100px;
+            height: 100px;
+            transform: translate(-50%, -50%);
+            filter: grayscale(100%);
+        }
+
+        #bg {
+            background-color: rgba(80, 80, 80, 0.2);
+        }
+
+        #img12 {
+            width: 150px;
+            height: 150px;
+            position: relative;
+            bottom: 50%;
+            transform: translate(0, 20%);
+        }
+
+        #bgw1 {
+            margin-top: 70px;
+            height: 300px;
+            box-shadow: 0 0 7px 2px grey;
+            border-radius: 7px;
+            z-index: 1;
+        }
+
+        #img13 {
+            width: 150px;
+            height: 150px;
+            transform: translate(0, 20%);
+            position: relative;
+            bottom: 50%;
+            right: 35%;
+        }
+
+        #bgw2 {
+            margin-top: 70px;
+            height: 300px;
+            box-shadow: 0 0 7px 2px grey;
+            border-radius: 7px;
+            z-index: 1;
+        }
+
+
+    </style>
+    <title>home</title>
+</head>
+<body>
+<div class="jumbotron rounded-fluid" id="bg">
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="col-8 text-center">
+                <p class="h1 text-center font-weight-bolder pb-2 border-bottom border-dark d-inline-block mt-2">Lorem
+                    ipsum dolor sit amet.</p>
+                <p class="text-center smaller text-muted mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    A magni praesentium suscipit tempora ullam. Aut beatae consequatur cumque distinctio eos error iste
+                    maiores molestiae neque pariatur perspiciatis, praesentium, quaerat quibusdam quidem recusandae
+                    temporibus tenetur veritatis voluptates! Ab alias aliquam amet beatae corporis culpa doloremque ea
+                    eaque enim eos eum facere fugiat, in modi molestiae placeat porro quas quasi ratione recusandae sint
+                    sit temporibus tenetur totam veritatis vitae voluptate voluptatibus? Adipisci, consequatur
+                    dignissimos dolorem ducimus fuga incidunt iusto, magni molestias nemo nihil perferendis porro
+                    provident quaerat soluta unde! Ab architecto dolore iure.</p>
+                <img src="photos/flowers.jpg" alt="photo" id="img11"
+                     class="position-absolute rounded-circle shadow-lg mt-1">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="jumbotron rounded-fluid mt-5">
+    <div class="container" id="bgw1">
+        <div class="row">
+            <div class="text-center">
+                <p class="h3 text-center font-weight-bolder pb-2 border-bottom border-dark d-inline-block mt-4 justify-content-center">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                <p class="col-8 text-start smaller text-muted mb-5 justify-content-start offset-1">Lorem ipsum dolor sit
+                    amet, consectetur adipisicing elit. A magni praesentium suscipit tempora ullam. Aut beatae
+                    consequatur cumque distinctio eos error iste maiores molestiae neque pariatur perspiciatis,
+                    praesentium, quaerat quibusdam quidem recusandae temporibus tenetur veritatis voluptates! Ab alias
+                    aliquam amet beatae corporis culpa doloremque ea eaque enim eos eum facere fugiat, in modi molestiae
+                    placeat porro quas quasi ratione recusandae sint sit temporibus tenetur totam veritatis vitae
+                    voluptate voluptatibus? Adipisci, consequatur dignissimos dolorem ducimus fuga incidunt iusto, magni
+                    molestias nemo nihil perferendis porro provident quaerat soluta unde! Ab architecto dolore iure.</p>
+                <img src="photos/flowers.jpg" alt="flower" id="img12" class="col-3 offset-9 rounded">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="jumbotron rounded-fluid mt-5">
+    <div class="container" id="bgw2">
+        <div class="row">
+            <div class="text-center">
+                <p class="h3 text-center font-weight-bolder pb-2 border-bottom border-dark d-inline-block mt-4 justify-content-center">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
+                <p class="col-9 text-start smaller text-muted mb-5 justify-content-end offset-3">Lorem ipsum dolor sit
+                    amet, consectetur adipisicing elit. A magni praesentium suscipit tempora ullam. Aut beatae
+                    consequatur cumque distinctio eos error iste maiores molestiae neque pariatur perspiciatis,
+                    praesentium, quaerat quibusdam quidem recusandae temporibus tenetur veritatis voluptates! Ab alias
+                    aliquam amet beatae corporis culpa doloremque ea eaque enim eos eum facere fugiat, in modi molestiae
+                    placeat porro quas quasi ratione recusandae sint sit temporibus tenetur totam veritatis vitae
+                    voluptate voluptatibus? Adipisci, consequatur dignissimos dolorem ducimus fuga incidunt iusto, magni
+                    molestias nemo nihil perferendis porro provident quaerat soluta unde! Ab architecto dolore iure.</p>
+                <img src="photos/flowers.jpg" alt="flower" id="img13" class=" col-8 rounded img-fluid">
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="jquery-4.0.0.min.js"></script>
+<script src="popper.min.js"></script>
+<script src="js/bootstrap.js"></script>
+</body>
+</html>
